@@ -1,0 +1,7 @@
+﻿교체 안내
+
+GitHub: 먼저 현재 저장소와 파티 JSON 백업. GitHub 교체 ZIP의 pokemon-champions-stat-lab 폴더 안 내용을 기존 저장소 루트에 같은 상대경로로 덮어쓰기. www만 바꾸면 Android/버전/검사 파일은 갱신되지 않으므로 전체 소스 교체 권장. .github/workflows/pages.yml은 www 배포 구조 유지. 이 작업에서는 push하지 않았습니다.
+웹: WEB ZIP을 풀고 web-standalone.html을 브라우저로 열면 기본 데이터/계산을 실행합니다. 서버/PWA용은 www 전체를 같은 경로로 호스팅합니다. file HTML과 기존 웹 사이트는 저장소가 달라 파티 내보내기/불러오기로 옮기세요.
+Android: ANDROID ZIP의 전체 폴더를 압축해제 → Node22+/JDK21/SDK36 준비 → npm ci → npm run sync → Android Studio에서 android 열기 → Gradle JDK21 설정 → Build APK(s). 자세한 절차는 ANDROID_BUILD_KO.txt. 기존 local.properties/캐시/빌드 결과/키는 배포본에서 제외했습니다.
+
+세부 변경/출처/한계: docs/MD_20261204/MD_UPDATE_REPORT_KO.txt

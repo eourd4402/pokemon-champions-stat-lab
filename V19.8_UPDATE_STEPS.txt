@@ -1,0 +1,11 @@
+Pokémon Champions Stat Lab v19.8 업데이트
+
+1. 기존 프로젝트를 보관한 뒤 이 폴더의 전체 내용을 새 작업 폴더에 압축 해제합니다.
+2. 웹 확인은 PokemonChampions_Web_v19.8 폴더의 OPEN_WEB.bat을 실행합니다.
+3. Android 앱은 이 폴더의 START_ANDROID_STUDIO.bat을 실행합니다.
+4. Android Studio에서 Build > Generate App Bundles or APKs > Generate APKs를 선택합니다.
+
+추가 기능
+- 광역기, 급소, 공격/특공 및 방어/특방 랭크 빠른 보정
+- 등록한 상대 포켓몬 전체의 피해 범위 동시 표시
+- 새 배틀 시 상대 기록과 빠른 보정값 동시 초기화

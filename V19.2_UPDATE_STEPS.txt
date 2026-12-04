@@ -1,0 +1,29 @@
+Pokémon Champions Stat Lab v19.2 업데이트 순서
+================================================
+
+이번 버전에서 추가된 기능
+- 도감의 각 포켓몬을 일반색/이로치 이미지로 개별 전환
+- 포켓몬별 이로치 선택 상태를 휴대폰에 저장
+- 샘플에서 선택된 지닌 도구 이미지 표시
+- 도구 이미지를 펼쳐 보고 눌러서 바로 선택
+- 기존 한글/영문 도구 검색과 이미지 목록 연동
+- v19.1의 싱글/더블 채용률 확인 및 샘플 적용 기능 유지
+
+Android 앱 만들기
+1. 이 폴더를 C:\AndroidProjects 같은 영문 경로에 둡니다.
+2. START_ANDROID_STUDIO.bat을 실행합니다.
+3. 명령 창이 끝나고 Android Studio가 열릴 때까지 기다립니다.
+4. Android Studio 오른쪽 아래의 Gradle 작업이 끝나는지 확인합니다.
+5. 상단 메뉴 Build > Generate App Bundles or APKs > Generate APKs를 누릅니다.
+6. 완료 알림에서 Locate를 누르면 debug APK가 열립니다.
+
+GitHub 웹/앱 코드 저장소 갱신
+1. pokemon-champions-stat-lab 저장소에서 최소한 www 폴더 전체를 새 버전으로 교체합니다.
+2. package.json, package-lock.json도 새 버전으로 교체합니다.
+3. Android 프로젝트까지 보관한다면 android 폴더와 루트 파일도 함께 올립니다.
+4. node_modules, android/.gradle, android/build, android/app/build는 올리지 않습니다.
+
+주의
+- 이미지는 처음 표시할 때 인터넷 연결이 필요합니다. 표시된 이미지는 이후 오프라인 캐시를 사용합니다.
+- 화면·버튼 같은 기능 변경은 새 APK/AAB를 만들어 배포해야 합니다.
+- pokemon-champions-data 저장소와 championsbattledata.com 연동은 그대로 유지됩니다.

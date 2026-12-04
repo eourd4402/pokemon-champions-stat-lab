@@ -1,0 +1,45 @@
+Pokémon Champions Stat Lab v19.5 업데이트 순서
+================================================
+
+이번 버전에서 추가된 기능
+- M-C 추가 명단·메가진화 6종·빠르모트 내장 보강
+- 냐오닉스·에써르·대쓰여너 암수 별도 표시
+- 메가스톤 수동 목록 숨김 및 메가폼 자동 장착 유지
+- 몬스터볼을 제외한 전체 배틀 도구 목록 제공
+- 이전 저장 샘플도 현재 포켓몬이 못 배우는 기술은 다시 삽입하지 않음
+- 선택 포켓몬이 Champions에서 배우는 기술만 샘플과 검색에 표시
+- 기술·특성을 적용하기 전에 효과와 주요 정보를 확인하는 창 추가
+- 적용 버튼을 눌러야 선택값 확정
+- 습득 기술 및 설명의 온라인 자동 갱신과 앱 내장 오프라인 백업
+- Regulation M-C 신규 기본 포켓몬 22종 추가 (전체 230종)
+- 신규 메가진화 6종과 메가스톤 자동 연동
+- 신규 도구 18종 추가
+- 신규 메가폼의 타입, 종족값, 최신 Champions 특성 반영
+- 노말주얼과 오라가드 계산 지원
+- v19.2의 이로치/도구 이미지 및 채용률 적용 기능 유지
+
+GitHub 데이터 저장소 먼저 갱신
+1. PokemonChampions_Data_v19.5.zip의 pokemon-champions-data 폴더를 엽니다.
+2. GitHub pokemon-champions-data 저장소의 기존 파일을 같은 구조로 교체합니다.
+3. data/champions-mc.json과 manifest.json이 저장소 최상위 기준으로 보이는지 확인합니다.
+4. Raw 주소로 manifest.json을 열어 championsLearnsets와 showdownAbilities 항목을 확인합니다.
+
+Android 앱 만들기
+1. 이 폴더를 C:\AndroidProjects 같은 영문 경로에 둡니다.
+2. START_ANDROID_STUDIO.bat을 실행합니다.
+3. 명령 창이 끝나고 Android Studio가 열릴 때까지 기다립니다.
+4. Android Studio 오른쪽 아래의 Gradle 작업이 끝나는지 확인합니다.
+5. 상단 메뉴 Build > Generate App Bundles or APKs > Generate APKs를 누릅니다.
+6. 완료 알림에서 Locate를 누르면 debug APK가 열립니다.
+
+GitHub 웹/앱 코드 저장소 갱신
+1. pokemon-champions-stat-lab 저장소에서 최소한 www 폴더 전체를 새 버전으로 교체합니다.
+2. package.json, package-lock.json도 새 버전으로 교체합니다.
+3. Android 프로젝트까지 보관한다면 android 폴더와 루트 파일도 함께 올립니다.
+4. node_modules, android/.gradle, android/build, android/app/build는 올리지 않습니다.
+
+주의
+- 이미지는 처음 표시할 때 인터넷 연결이 필요합니다. 표시된 이미지는 이후 오프라인 캐시를 사용합니다.
+- 화면·버튼 같은 기능 변경은 새 APK/AAB를 만들어 배포해야 합니다.
+- pokemon-champions-data 저장소는 Regulation M-C 보정 자료를 포함합니다.
+- championsbattledata.com 연동은 그대로 유지됩니다.

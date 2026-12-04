@@ -1,9 +1,10 @@
 {
   "name": "pokemon-champions-stat-lab",
-  "version": "19.0.0",
+  "version": "19.40.0",
   "private": true,
   "description": "Pokémon Champions Stat Lab web/PWA and Capacitor Android app",
   "scripts": {
+    "check": "node scripts/check-app.mjs && node scripts/check-move-selection.mjs && node scripts/check-detailed-battle.mjs && node scripts/check-maintenance.mjs && node scripts/check-item-fold.mjs && node scripts/check-speed-rank.mjs && node scripts/check-md-calculation.mjs && node scripts/check-md-data.mjs",
     "sync": "cap sync android",
     "open:android": "cap open android",
     "android": "npm run sync && npm run open:android",

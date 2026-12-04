@@ -1,0 +1,12 @@
+Pokémon Champions Stat Lab v19.7 업데이트
+
+1. 이 프로젝트 폴더 전체를 영문 경로에 압축 해제합니다.
+2. START_ANDROID_STUDIO.bat을 실행합니다.
+3. Gradle 동기화 후 APK 또는 AAB를 생성합니다.
+4. 웹 확인은 PokemonChampions_Web_v19.7의 OPEN_WEB.bat을 실행합니다.
+
+추가 기능
+- 상대 파티 6칸 배틀 세션 기록
+- 새 배틀 버튼으로만 상대 기록 초기화
+- 내 저장 포켓몬과 저장 기술을 누르는 주는 피해 계산
+- 무보정/H32/최대 내구/전체 가능 범위 동시 표시

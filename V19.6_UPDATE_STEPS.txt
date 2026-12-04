@@ -1,0 +1,17 @@
+Pokémon Champions Stat Lab v19.6 업데이트 순서
+
+1. 이 폴더 전체를 기존 프로젝트와 섞지 말고 새 폴더에 풉니다.
+2. START_ANDROID_STUDIO.bat을 실행합니다.
+3. Android Studio의 Gradle 동기화가 끝나면 Build > Generate App Bundles or APKs > Generate APKs를 누릅니다.
+4. 웹에서 먼저 확인하려면 PokemonChampions_Web_v19.6 폴더의 START_WEB.bat을 실행합니다.
+
+이번 버전의 핵심
+- 첫 화면: 파티 / 배틀 선택
+- 파티: 기존 기능 유지 + 6개 파티 저장
+- 배틀: 받은 피해와 물리/특수 입력으로 저장 파티 전체 피해 범위 비교
+- 이전 단일 보관함 데이터는 첫 번째 파티로 자동 이관
+
+주의
+- 저장 데이터는 브라우저/앱의 localStorage에 있습니다.
+- 받은 피해 비교는 타입 상성, 특성, 도구, 급소, 날씨 등 별도 배율을 자동으로 보정하지 않습니다.
+- 주는 피해 계산은 다음 설계 단계용 화면만 있고 아직 동작하지 않습니다.
